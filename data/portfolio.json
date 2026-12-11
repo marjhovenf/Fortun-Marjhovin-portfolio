@@ -1,0 +1,90 @@
+{
+  "personalInfo": {
+    "name": "Marjhovin M. Fortun",
+    "title": "2nd Year BS Information Technology Student",
+    "tagline": "I am learning how to build programs and websites.",
+    "ctaText": "See My Projects",
+    "ctaLink": "#projects",
+    "profileImage": "images/1.jpg",
+    "profileAlt": "Photo of Marjhovin M, Fortun",
+    "email": "Marjhovenf@gmail.com",
+    "about": {
+      "intro": "Hi! I am Marjhovin, a 2ndyear IT student who loves learning how computers and websites work.",
+      "background": "I started coding last year. So far I have learned C programming, basic HTML, CSS, and JavaScript in my classes.",
+      "interests": ["Programming", "Web design", "Playing games", "Listening to music"],
+      "goals": "I want to become a software developer and keep improving my coding skills every semester."
+    }
+  },
+  "socialLinks": [
+    { "name": "GitHub", "url": "https://github.com/marjhovenf" },
+    { "name": "Facebook", "url": "https://www.facebook.com/marjhoven.fortun.5" }
+
+  ],
+  "skills": [
+    {
+      "category": "Programming",
+      "items": ["C", "JavaScript", "Problem solving"]
+    },
+    {
+      "category": "Web Development",
+      "items": ["HTML5", "CSS3", "JSON"]
+    },
+    {
+      "category": "Tools",
+      "items": ["Git", "GitHub", "VS Code"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "years": "2025 - 2026",
+      "description": "Currently in my Secondyear. I am studying programming, data structures, and web development."
+    },
+    {
+      "institution": "Agusan National Senior High School",
+      "program": "STEM- Science Technology Engineering and Mathematics",
+      "years": "2023 - 2025",
+      "description": "I completed Senior High School under the STEM strand, Where i discovered my passion for programming."
+    },
+    {
+      "institution": "Agusan National High School",
+      "program": "SPA - Special Program in the ARTS",
+      "years": "2023 - 2023",
+      "description": "Completed junior high school under the Special Program in the ARTS(SPA), initially aspiring to become finding my passion."
+    },
+    {
+      "institution": "Agusan Pequeño Elementary School",
+      "years": "2023 - 2023",
+      "description": "After I Finished Elementary, where I initially aspired to become a police officer."
+    }
+    
+
+  ],
+  "projects": [
+    {
+      "title": "Import_Student_PHP",
+      "description": "A PHP and PDO MySQL connection script for the student_api database that enforces strict types, uses real prepared statements with associative array fetching, and logs connection errors while returning a 500 JSON response on failure.",
+      "image": "images/4.jpg",
+      "alt": "Screenshot of my PHP project",
+      "technologies": ["HTML"],
+      "link": "https://lh3.googleusercontent.com/u/0/d/1w2_LO23Edd8KE9sRKSwEsNnuL_yypgsb=w1024-h963-iv1?auditContext=forDisplay"
+    },
+    {
+      "title": "Simple Calculator (Class Exercise)",
+      "description": "A basic web calculator interface showing 0 on its display screen with arithmetic buttons (+, ×, −), clear (C), decimal (.), and equals (=) that performs calculations.",
+      "image": "images/2.jpg",
+      "alt": "Picture of a calculator program",
+      "technologies": ["CSS"],
+      "link": "https://lh3.google.com/u/0/d/14V6hclTYYu4Dc-LIU1OtZtP7PHxpS81k=w1920-h960-iv1?auditContext=prefetch"
+    },
+    {
+      "title": "Student Grade Checker (Class Exercise)",
+      "description": "A web-based Student Records Viewer interface that displays a table of student records and lets users search by name, middle initial, or program, filter by program or year level, and sort or reset the list.",
+      "image": "images/3.jpg",
+      "alt": "Picture of a grade checker program",
+      "technologies": ["JavaScript"],
+      "link": "https://lh3.google.com/u/0/d/14el0qqbsB9JngPKwKGco-ksf0OEXBhw4=w1920-h960-iv1?auditContext=prefetch"
+    }
+  ]
+}
