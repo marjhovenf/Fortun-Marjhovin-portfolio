@@ -1,6 +1,6 @@
 # JSON-Driven Personal Portfolio Website
 
-**Author:** Juan Dela Cruz (replace with your name)
+**Author:** Marjhovin M. Fortun
 **Course:** IT 110 - Final Project
 
 ## Description
